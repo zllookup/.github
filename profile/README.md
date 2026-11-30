@@ -17,7 +17,7 @@ Each repository has an OpenAPI contract, `product.json`, `llms.txt` and runnable
 
 ## Which call to use
 
-All endpoints share one API key (`X-API-Key`), one balance and the base URL `https://zllookup.com`.
+All endpoints share one API key (`X-API-Key`), one balance and the base URL `https://api.zllookup.com`.
 
 - **Realtime:** `POST /api/v1/check` for one identifier, or `POST /api/v1/batch-check` for up to 100. The answer comes back in the same response — use it in sign-up forms, CRMs and support tools.
 - **Bulk:** `POST /api/v1/bulk-tasks` uploads a `.txt`/`.csv` file and returns a task id; poll `GET /api/v1/bulk-tasks/{id}` and download `result_url` when it succeeds.
